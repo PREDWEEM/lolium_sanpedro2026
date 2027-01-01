@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2027-01-01T18:25:19+00:00",
+  "ejecucion_utc": "2027-01-01T23:58:34+00:00",
   "sitio": "San Pedro",
   "latitud": -33.7328,
   "longitud": -59.7965,
@@ -17,6 +17,6 @@
   "estadistico_operativo": "P50",
   "inicio_pronostico": "2027-01-01",
   "fin_pronostico": "2027-01-07",
-  "miembros_validos_min": 50,
+  "miembros_validos_min": 51,
   "huecos_finales": []
 }
