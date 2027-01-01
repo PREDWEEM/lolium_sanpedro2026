@@ -1,60 +1,22 @@
 {
-  "ejecucion_utc": "2026-12-31T23:49:13+00:00",
+  "ejecucion_utc": "2027-01-01T16:20:03+00:00",
   "sitio": "San Pedro",
   "latitud": -33.7328,
   "longitud": -59.7965,
   "estacion_siga": "A872890",
   "estado_siga": "SIGA_remoto",
-  "ultima_observacion_siga": "2026-10-01",
+  "ultima_observacion_siga": null,
   "tmedia_siga_derivada": [],
-  "observaciones_siga_descartadas": [
-    "2026-06-09",
-    "2026-07-21",
-    "2026-07-24",
-    "2026-08-15"
-  ],
-  "huecos_siga": [
-    "2026-06-09",
-    "2026-06-10",
-    "2026-06-11",
-    "2026-07-21",
-    "2026-07-22",
-    "2026-07-24",
-    "2026-07-25",
-    "2026-08-15",
-    "2026-08-16",
-    "2026-08-18",
-    "2026-08-19"
-  ],
-  "rangos_provisionales": [
-    {
-      "inicio": "2026-06-09",
-      "fin": "2026-06-11"
-    },
-    {
-      "inicio": "2026-07-21",
-      "fin": "2026-07-22"
-    },
-    {
-      "inicio": "2026-07-24",
-      "fin": "2026-07-25"
-    },
-    {
-      "inicio": "2026-08-15",
-      "fin": "2026-08-16"
-    },
-    {
-      "inicio": "2026-08-18",
-      "fin": "2026-08-19"
-    }
-  ],
-  "fuente_provisional": "ECMWF_IFS_HISTORICO",
-  "filas_provisionales": 11,
-  "fecha_fin_campania": "2026-10-01",
-  "fuente_pronostico": null,
+  "observaciones_siga_descartadas": [],
+  "huecos_siga": [],
+  "rangos_provisionales": [],
+  "fuente_provisional": null,
+  "filas_provisionales": 0,
+  "fecha_fin_campania": "2027-10-01",
+  "fuente_pronostico": "ECMWF_IFS_ENS_025",
   "estadistico_operativo": "P50",
-  "inicio_pronostico": null,
-  "fin_pronostico": null,
-  "miembros_validos_min": null,
+  "inicio_pronostico": "2027-01-01",
+  "fin_pronostico": "2027-01-07",
+  "miembros_validos_min": 50,
   "huecos_finales": []
 }
